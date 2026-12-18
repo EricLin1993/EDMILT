@@ -90,6 +90,7 @@ S.-J. Kim, K. Koh, M. Lustig, S. Boyd, and D. Gorinevsky, "An interior-point met
 
 - [SCREEN](https://github.com/EricLin1993/SCREEN): a general reconstruction method for multidimensional sparse sampling NMR (Fourier, mixed Fourier–Laplace, and Laplace).
 - [GRIN-Toolbox](https://github.com/EricLin1993/GRIN): a versatile MATLAB toolbox (with GUI) for regularized inversion in NMR and MRI.
+- [SpEMSK](https://github.com/EricLin1993/SpEMSK): self-navigated motion detection and spoke-reordering dynamic reconstruction for musculoskeletal 3D radial MRI (Medical Image Analysis, 2027).
 
 ## License
 
